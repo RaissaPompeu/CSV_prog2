@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{url_for('static', filename='style.css')}}">
+    <title>Huntrix</title>
+</head>
+<body>
+    <nav style="display: flex; text-decoration: none;">
+        <a href="{{url_for('home')}}" style="color: rgb(199, 29, 171);"> Mira | </a>
+        <a href="{{url_for('register')}}" style="color: rgb(42, 200, 211);"> Zoey | </a>
+        <a href="{{url_for('about')}}" style="color: rgb(134, 22, 209);"> Rumi </a>
+    </nav>
+    <h1 style="color:rgb(199, 29, 171)">Mira</h1>
+    <p>Mira é a dançarina principal e coreógrafa do grupo</p>
+    <img width="550px" src="https://i.ytimg.com/vi/Ka73YeuCdnA/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLBDO74GoS37W7vJep6c1UPB-x_oMg" alt="MIRA DIVA">
+    <ul>
+        {% for user in users %}
+        <li>{{user[0]}} - {{ user [1] }}</li>
+        {% endfor%}
+    </ul>
+    <a href="{{url_for('register') }}"> Registrar-se</a>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{url_for('static', filename='style.css')}}">
+    <title>Form</title>
+</head>
+<body>
+    <nav style="display: flex; text-decoration: none;">
+        <a href="{{url_for('home')}}" style="color: rgb(199, 29, 171);"> Mira | </a>
+        <a href="{{url_for('register')}}" style="color: rgb(42, 200, 211);"> Zoey | </a>
+        <a href="{{url_for('about')}}" style="color: rgb(134, 22, 209);"> Rumi </a>
+    </nav>
+
+    <h1 style="color: rgb(42, 200, 211);">Zoey</h1>
+    <p>Zoey é  rapper e compositora das músicas o grupo</p>
+    <img width="550px" src="https://billboardphilippines.com/wp-content/uploads/2025/06/BBPH-HUNTRIX-ZOEY-INART.webp" alt="ZOEY">
+
+    <h2>Registre sua Visita</h2>
+    <form action="" method="post">
+        <label for="">Nome: </label>
+        <input type="text" name="name" required><br>
+        <label for="">Email: </label>
+        <input type="text" name="email" required><br>
+        <input type="submit" value="Registrar">
+    </form>
+
+</body>
+</html>
